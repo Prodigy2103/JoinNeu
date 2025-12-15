@@ -1,0 +1,13 @@
+@use '../../../../../public/styles/all_styles' as all;;
+
+:host {
+    display: flex;
+    @include all.size($w: 95%, $h: 22dvh);
+    @include all.mobile {
+        height: 9dvh;
+    }
+}
+
+img {
+    height: 50px;
+}
